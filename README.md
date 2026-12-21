@@ -1,5 +1,6 @@
-Description
-    Script to check py and os environment
+# fde-learning
 
-How to run
-    In a terminal copy and paste this command: uv run main.py
+Exercises from my Forward Deployed Engineer study plan.
+
+## How to run
+`uv run main.py`
